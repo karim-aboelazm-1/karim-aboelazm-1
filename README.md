@@ -2,7 +2,7 @@
 
 <!-- Top Executive Banner -->
 <!-- Tip: Upload the generated banner image to your GitHub profile repo (e.g., as assets/banner.png) and replace the URL below with ./assets/banner.png -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:714B67,100:2E1A47&height=220&section=header&text=Karim%20Mohammed%20Aboelazm&fontSize=38&fontColor=ffffff&fontAlignY=36&desc=Senior%20Odoo%20Developer%20%C2%B7%20Python%20%26%20JavaScript%20Engineer%20%C2%B7%20ERP%20Solutions%20Architect&descAlignY=58&descSize=16" alt="Karim Mohammed Aboelazm - Senior Odoo Developer Banner" width="100%" />
+<img src="https://github.com/karim-aboelazm-1/karim-aboelazm-1/blob/main/25d2fd42-4f4a-4654-8e87-b8b8e0577213.webp" alt="Karim Mohammed Aboelazm - Senior Odoo Developer Banner" width="100%" />
 
 <!-- Dynamic Typing Headline -->
 <a href="https://github.com/karim-aboelazm-1">
