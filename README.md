@@ -178,8 +178,8 @@ class KarimAboelazm:
 ## GitHub Analytics & Activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=karim-aboelazm-1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=karim-aboelazm-1&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
+  <img width="49%" src="https://github-readme-stats-five-pi-68.vercel.app/api?username=karim-aboelazm-1&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
+  <img width="49%" src="https://github-readme-stats-five-pi-68.vercel.app/api/top-langs/?username=karim-aboelazm-1&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&count_private=true" alt="Top Languages" />
   <br />
   <img width="74%" src="https://streak-stats.demolab.com?user=karim-aboelazm-1&theme=tokyonight&hide_border=true" alt="Contribution Streak" />
 </div>
