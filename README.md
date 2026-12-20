@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Top Executive Banner -->
-<!-- Tip: Upload the generated banner image to your GitHub profile repo (e.g., as assets/banner.png) and replace the URL below with ./assets/banner.png -->
-<img src="https://github.com/karim-aboelazm-1/karim-aboelazm-1/blob/main/25d2fd42-4f4a-4654-8e87-b8b8e0577213.webp" alt="Karim Mohammed Aboelazm - Senior Odoo Developer Banner" width="100%" />
+<img src="https://github.com/karim-aboelazm-1/karim-aboelazm-1/raw/main/25d2fd42-4f4a-4654-8e87-b8b8e0577213.webp" alt="Karim Mohammed Aboelazm - Senior Odoo Developer Banner" width="100%" />
 
 <!-- Dynamic Typing Headline -->
 <a href="https://github.com/karim-aboelazm-1">
@@ -12,6 +11,7 @@
 <br />
 
 <!-- Primary Social & Direct Contact Badges -->
+[![Portfolio](https://img.shields.io/badge/Portfolio-metatrondev.com-714B67?style=for-the-badge&logo=googlechrome&logoColor=white)](https://metatrondev.com/p/karim-aboelazm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Karim_Aboelazm-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karim-aboelazm/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Direct_Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201278789685)
 [![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/kar.rim.307253)
@@ -26,6 +26,13 @@
 [![Profile Views](https://komarev.com/ghpvc/?username=karim-aboelazm-1&style=flat-square&color=714B67)](https://github.com/karim-aboelazm-1)
 [![Followers](https://img.shields.io/github/followers/karim-aboelazm-1?style=flat-square&color=714B67)](https://github.com/karim-aboelazm-1?tab=followers)
 
+<br />
+
+<!-- Portfolio Call-to-Action -->
+<a href="https://metatrondev.com/p/karim-aboelazm">
+  <img src="https://img.shields.io/badge/%F0%9F%9A%80_VIEW_MY_LIVE_PORTFOLIO-714B67?style=for-the-badge&labelColor=2E1A47" alt="View My Live Portfolio" height="42" />
+</a>
+
 </div>
 
 ---
@@ -39,6 +46,7 @@ My engineering focus sits at the intersection of **deep backend architecture (Py
 ```python
 class KarimAboelazm:
     role = "Senior Odoo Developer & ERP Solutions Architect"
+    portfolio = "https://metatrondev.com/p/karim-aboelazm"
     experience_years = "5+"
     most_used_languages = ["Python", "JavaScript", "SQL", "XML / QWeb"]
     odoo_versions = ["12", "13", "14", "15", "16", "17", "18", "19"]
@@ -49,6 +57,26 @@ class KarimAboelazm:
         "Multi-Company ERP, ETL Pipelines & BI Analytics",
     ]
 ```
+
+---
+
+## Professional Portfolio
+
+<div align="center">
+
+| | |
+| :--- | :--- |
+| **Live Portfolio** | [metatrondev.com/p/karim-aboelazm](https://metatrondev.com/p/karim-aboelazm) |
+| **What You'll Find** | Case studies, production-grade Odoo modules, system architecture, integrations & technical deep-dives |
+| **Best For** | Recruiters, hiring managers & clients evaluating real-world ERP delivery |
+
+<br />
+
+<a href="https://metatrondev.com/p/karim-aboelazm">
+  <img src="https://img.shields.io/badge/Explore_Full_Portfolio_%E2%86%92-714B67?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore Full Portfolio" />
+</a>
+
+</div>
 
 ---
 
@@ -133,6 +161,8 @@ class KarimAboelazm:
 - Engineered a resumable, batch-streaming data migration framework supporting CSV, Excel, JSON/NDJSON, XML, SQL databases, and REST endpoints.
 - Developed analytics and BI export pipelines enabling structured dataset synchronization, executive KPI dashboards, and operational reporting.
 
+> 📂 Full case studies, screenshots, and architecture breakdowns are available on my **[live portfolio →](https://metatrondev.com/p/karim-aboelazm)**
+
 ---
 
 ## Industry Domain Experience
@@ -172,6 +202,7 @@ Open to **Senior / Lead Odoo Developer roles**, **ERP Architecture consulting**,
 
 <div align="center">
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-714B67?style=for-the-badge&logo=googlechrome&logoColor=white)](https://metatrondev.com/p/karim-aboelazm)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_Professionally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karim-aboelazm/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B20_127_878_9685-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201278789685)
 [![Facebook](https://img.shields.io/badge/Facebook-Karim_Aboelazm-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/kar.rim.307253)
